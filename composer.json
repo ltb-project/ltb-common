@@ -11,10 +11,10 @@
     "require": {
         "php": ">=7.4",
         "ext-ldap": ">=7.4",
-        "phpmailer/phpmailer": "^6.5.0",
-        "symfony/cache": "^v5.4.42",
-        "predis/predis": "^v2.2.2",
-        "bjeavons/zxcvbn-php": "^1.0",
+        "phpmailer/phpmailer": "^7.4.1",
+        "symfony/cache": "^v8.2.0",
+        "predis/predis": "^v3.8.0",
+        "bjeavons/zxcvbn-php": "^1.4.2",
         "mxrxdxn/pwned-passwords": "^v2.1.0"
     },
     "require-dev": {
