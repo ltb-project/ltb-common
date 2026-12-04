@@ -12,7 +12,7 @@
         "php": ">=7.4",
         "ext-ldap": ">=7.4",
         "phpmailer/phpmailer": "^7.4.1",
-        "symfony/cache": "^v8.2.0",
+        "symfony/cache": "^v5.4.57",
         "predis/predis": "^v3.8.0",
         "bjeavons/zxcvbn-php": "^1.4.2",
         "mxrxdxn/pwned-passwords": "^v2.1.0"
