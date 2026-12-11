@@ -7,7 +7,7 @@
   entropyPath = new Map([["ssp", "?action=checkentropy"], ["sd", "?page=checkentropy"]]);
   loginField =  new Map([["ssp", "#login"], ["sd", "#info_identifier td"]]);
 
-  bootstrapClasses = new Map([["Err", "bg-danger"], ["0", "bg-danger"], ["1", "bg-warning"], ["2", "bg-info"], ["3", "bg-primary"], ["4", "bg-success"]]);
+  bootstrapClasses = new Map([["Err", "entrobybarError"], ["0", "entrobybarLevel0"], ["1", "entrobybarLevel1"], ["2", "entrobybarLevel2"], ["3", "entrobybarLevel3"], ["4", "entrobybarLevel4"]]);
 
   barWidth = new Map([["Err", "0"], ["0", "20"], ["1", "40"], ["2", "60"], ["3", "80"], ["4", "100"]]);
 

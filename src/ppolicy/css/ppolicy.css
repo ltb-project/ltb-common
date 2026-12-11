@@ -31,3 +31,35 @@
 .entropyHidden {
   display: none;
 }
+
+.entrobybarError {
+  background-color: #dc3545;
+}
+
+.entrobybarLevel0 {
+  background-color: #dc3545;
+}
+
+.entrobybarLevel1 {
+  background-color: #946f00;
+}
+
+.entrobybarLevel2 {
+  background-color: #07778d;
+}
+
+.entrobybarLevel3 {
+  background-color: #02409d;
+}
+
+.entrobybarLevel4 {
+  background-color: #008000;
+}
+
+#entropybar-msg {
+  background-color: #f0f0f0;
+}
+
+#entropybar.progress {
+  background-color: #6e6e6e;
+}
