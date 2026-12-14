@@ -34,24 +34,32 @@
   setResult = function(field, result) {
     var ref, ref1;
     ppolicyResults[field] = result;
-    $("#" + field).removeClass('fa-times fa-check fa-spinner fa-pulse fa-info-circle fa-question-circle text-danger text-success text-info text-secondary');
-    $("#" + field).attr('role', 'status');
+    checkElement = $("#" + field + " .icon");
+    textElement = $("#" + field + " .sr-only");
+    checkElement.removeClass('fa-times fa-check fa-spinner fa-pulse fa-info-circle fa-question-circle text-danger text-success text-info text-secondary');
+    checkElement.attr('role', 'status');
     switch (result) {
       case "good":
-        $("#" + field).addClass('fa-check text-success');
+        checkElement.addClass('fa-check text-success');
+        textElement.text( $("#ppolicy_completed").text() );
         break;
       case "bad":
-        $("#" + field).addClass('fa-times text-danger');
-        $("#" + field).attr('role', 'alert');
+        checkElement.addClass('fa-times text-danger');
+        checkElement.attr('role', 'alert');
+        textElement.text( $("#ppolicy_notcompleted").text() );
         break;
       case "unknown":
-        $("#" + field).addClass('fa-question-circle text-secondary');
+        checkElement.addClass('fa-question-circle text-secondary');
+        textElement.text( $("#ppolicy_unknown").text() );
         break;
       case "waiting":
-        $("#" + field).addClass('fa-spinner fa-pulse text-secondary');
+        checkElement.addClass('fa-spinner fa-pulse text-secondary');
+        textElement.text( $("#ppolicy_waiting").text() );
         break;
       case "info":
-        $("#" + field).addClass('fa-info-circle text-info');
+        checkElement.addClass('fa-info-circle text-info');
+        textElement.text( $("#ppolicy_information").text() );
+        break;
     }
     if (Object.values(ppolicyResults).every((function(_this) {
       return function(value) {
